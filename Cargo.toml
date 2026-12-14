@@ -1,0 +1,46 @@
+[package]
+name = "camera"
+version = "0.1.2"
+edition = "2021"
+license = "MIT"
+publish = false
+
+# Sharan's repository must lie beside this one, as ../sharan: the viewer, the photos and the drawing are shared
+[dependencies]
+ui = { path = "../sharan/shared/ui" }
+library = { path = "../sharan/shared/library" }
+viewer = { path = "../sharan/shared/viewer" }
+rqrr = { version = "0.11", default-features = false }   # reads QR codes; MIT or Apache-2.0, and ISC
+
+[dev-dependencies]
+image = { version = "0.25", default-features = false }
+
+[features]
+profile = ["ui/profile"]   # never in the normal build
+tests = []                 # the switches for tests and pictures, see the top of src/main.rs; never in the package
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+unused_must_use = "deny"
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }
+undocumented_unsafe_blocks = "deny"
+unwrap_used = "deny"                    # outside tests, see clippy.toml
+missing_safety_doc = "deny"
+await_holding_lock = "deny"
+significant_drop_in_scrutinee = "deny"  # a lock held through a whole match or loop by accident
+mem_forget = "deny"
+allow_attributes_without_reason = "deny"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
+# a panic unwinds: the camera's thread reports it in plain words instead of taking the app down
+
+# cargo build --profile profiling --features profile: the same program with names for the flame graph
+[profile.profiling]
+inherits = "release"
+strip = false
+debug = "line-tables-only"

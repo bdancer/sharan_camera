@@ -1,0 +1,18 @@
+# Goes to ~/.local/share/applications/camera.desktop. Exec is the same command as in local.Camera.service: by it the
+# phone knows whose window it is. The icon calls Show over D-Bus; see src/service.rs for Warm and Cancel.
+# The package starts it through sailjail, with the permissions below and those in sharan-camera.profile.
+[Desktop Entry]
+Type=Application
+Name=Sharan Camera
+X-Sharan-Name=Camera
+Icon=icon-launcher-camera
+Exec=/home/defaultuser/camera/camera --service
+X-Maemo-Service=local.Camera
+X-Maemo-Object-Path=/
+X-Maemo-Method=local.Camera.Show
+X-Sharan-Replaces=jolla-camera.desktop
+
+[X-Sailjail]
+OrganizationName=io.bnblab.sharan
+ApplicationName=camera
+Permissions=Camera;Microphone;Pictures;Videos;Location

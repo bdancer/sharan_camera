@@ -1,0 +1,4 @@
+# Goes to ~/.local/share/dbus-1/services/local.Camera.service: D-Bus starts the program with the first call.
+[D-BUS Service]
+Name=local.Camera
+Exec=/home/defaultuser/camera/camera --service
