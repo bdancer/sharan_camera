@@ -26,7 +26,7 @@ Part of [Sharan](https://github.com/bdancer/sharan).
 - **Take control.** Pro mode has ISO, shutter time up to half a second, white balance and focus. Each one can stay on Auto. Tools shows flash, timer, size, grid and More in place of the dial; the flash works while ISO and shutter are on Auto.
 - **Use the volume keys.** Either one is a shutter while the camera is in front: a photo, or the start and the end of a video. While you look at your photos they change the volume as always.
 - **Read QR codes.** Point at one in Photo mode and its text appears. Web links, phone numbers, email addresses and places get an Open button. A web address that is not protected shows its `http://`.
-- **Look at what you took.** Tap the small picture to swipe through your photos and videos, and to share or delete them. There is Undo for a few seconds after a delete. A deleted photo goes to Recently Deleted, where Sharan Gallery keeps it for 30 days. If you open the camera while the phone is locked, your photos stay closed, also when the camera was still open from before.
+- **Look at what you took.** Tap the small picture to swipe through your photos and videos, and to share, edit or delete them: the editor is Sharan Gallery's, and an edit shows in both apps. There is Undo for a few seconds after a delete. A deleted photo goes to Recently Deleted, where Sharan Gallery keeps it for 30 days. If you open the camera while the phone is locked, your photos stay closed, also when the camera was still open from before.
 
 Location is off until you turn it on under More. It is saved in photos, not in videos, and only if the phone has found its position within the last two minutes. The shutter sound can be turned off there too.
 
